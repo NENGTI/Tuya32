@@ -1,0 +1,42 @@
+# Classes (KEYWORD1)
+TuyaDevice	KEYWORD1
+TuyaProtocol	KEYWORD1
+TuyaCrypto	KEYWORD1
+TuyaDiscovery	KEYWORD1
+TuyaIR	KEYWORD1
+TuyaCloud	KEYWORD1
+TuyaError	KEYWORD1
+TuyaDiscoveredDevice	KEYWORD1
+
+# Methods & Functions (KEYWORD2)
+connect	KEYWORD2
+disconnect	KEYWORD2
+isConnected	KEYWORD2
+ensureConnected	KEYWORD2
+getStatus	KEYWORD2
+setDPS	KEYWORD2
+setDpBool	KEYWORD2
+setDpInt	KEYWORD2
+setDpString	KEYWORD2
+getDpBool	KEYWORD2
+getDpInt	KEYWORD2
+getDpString	KEYWORD2
+sendIrBase64	KEYWORD2
+sendIrPulses	KEYWORD2
+pulsesToBase64	KEYWORD2
+startIrLearning	KEYWORD2
+exitIrLearning	KEYWORD2
+receiveIrLearnedCode	KEYWORD2
+begin	KEYWORD2
+poll	KEYWORD2
+setIp	KEYWORD2
+getIp	KEYWORD2
+getLastError	KEYWORD2
+lastErrorString	KEYWORD2
+
+# Constants (LITERAL1)
+TUYA_PORT	LITERAL1
+TUYA_UDP_PORT_PLAIN	LITERAL1
+TUYA_UDP_PORT_ENC	LITERAL1
+TUYA_PROTOCOL_33	LITERAL1
+TUYA_PROTOCOL_35	LITERAL1

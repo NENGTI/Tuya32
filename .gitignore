@@ -1,0 +1,33 @@
+# Credentials and local secrets (NEVER commit)
+secrets.h
+**/secrets.h
+*.local.h
+tuya-raw.json
+devices.json
+tinytuya.json
+snapshot.json
+*.key
+*.pem
+.env
+.env.*
+
+# Build artifacts & IDE files
+.pio/
+.vscode/
+.cache/
+build/
+dist/
+*.bin
+*.elf
+*.map
+*.o
+*.a
+compile_commands.json
+
+# OS & temporary files
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+__pycache__/
+.venv/
